@@ -1,0 +1,114 @@
+[
+  {
+    "id": "bien_ngoc",
+    "name": "Biển Ngọc",
+    "short": "Ngọc",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\bien_ngoc.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "bien_xanh_sau",
+    "name": "Biển Xanh Sâu",
+    "short": "Xanh",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\bien_xanh_sau.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "hoang_hon_bien",
+    "name": "Hoàng Hôn Biển",
+    "short": "Hôn",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\hoang_hon_bien.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "nui_rung_xanh",
+    "name": "Núi Rừng Xanh",
+    "short": "Rừng",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\nui_rung_xanh.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "do_an_tuoi",
+    "name": "Đồ Ăn Tươi",
+    "short": "Món1",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\do_an_tuoi.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "do_nuong_am",
+    "name": "Đồ Nướng Ấm",
+    "short": "Món2",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\do_nuong_am.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "banh_ngot_sang",
+    "name": "Bánh Ngọt Sáng",
+    "short": "Bánh",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\banh_ngot_sang.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "id": "sai_gon_chieu",
+    "name": "Phố Nắng Chiều",
+    "short": "Phố2",
+    "cube": "D:\\AGENT LUONG\\Projects\\ZVE10-Themed-Looks-VN\\cubes\\sai_gon_chieu.cube",
+    "adjust": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  }
+]
